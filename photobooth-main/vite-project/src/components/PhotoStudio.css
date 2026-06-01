@@ -23,7 +23,7 @@
   padding: 0;
   height: 100vh;
   position: relative;
-  background-image: url('/images/soft.png'); /* relative to /public */
+  background-image: url('/images/buh.jpg'); /* relative to /public */
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
